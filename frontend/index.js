@@ -37,6 +37,8 @@ function randomUser() {
       userName.innerHTML =
         data.results[0].name.first + " " + data.results[0].name.last;
       userGender.innerHTML = data.results[0].gender;
+
+      
     })
     .catch(function (err) {
       console.log(err);

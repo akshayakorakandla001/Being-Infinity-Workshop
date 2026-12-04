@@ -1,3 +1,6 @@
+.body {
+  margin: 0px;
+}
 .card {
   border-width: 3px;
   border-color: black;
@@ -20,4 +23,23 @@
 }
 .card button:hover {
   background-color: burlywood;
+}
+
+.navbar {
+  border-width: 3px;
+  border-color: black;
+  border-style: solid;
+  margin-bottom: 20px;
+  padding: 10px;
+  background-color: burlywood;
+  text-align: center;
+}
+
+.navbar a {
+  padding: 15px;
+  text-decoration: none;
+  color: brown;
+}
+.navbar a:hover {
+  cursor: pointer;
 }
